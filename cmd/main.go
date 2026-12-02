@@ -116,11 +116,13 @@ func save(root, src, link, name, notes string) (string, error) {
 * Problem name: %s
 * Saved at: %s
 * Notes: %s
+* Thinking time: %s
+* Implementation time: %s
  */
 
 `, safe(link), safe(name),
 		now.Format("2006-01-02 15:04:05 -07:00"),
-		strings.ReplaceAll(safe(notes), "\n", "\n*        "))
+		strings.ReplaceAll(safe(notes), "\n", "\n*        "), "", "")
 
 	f, err := os.OpenFile(dest, os.O_WRONLY|os.O_CREATE|os.O_EXCL, 0644)
 	if err != nil {
