@@ -6,8 +6,8 @@
 * Saved at: 2026-12-05 16:28:16 +02:00
 * Notes: Tricky easy problem, but I found it pretty hard to solve this one
 *        I didn't think of the edge cases properly which costed me time to solve this.
-* Thinking time:
-* Implementation time:
+* Thinking time: 20 mins
+* Implementation time: 1 hrs
  */
 
 // Generated at: 2026-12-05 15:15:38 +02:00
