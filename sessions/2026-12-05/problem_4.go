@@ -5,8 +5,8 @@
 * Problem name: D. Lock and Unlock
 * Saved at: 2026-12-05 20:33:29 +02:00
 * Notes: I got the solution idea, yet could not implement this problem by hand alone. [needs a revision]
-* Thinking time:
-* Implementation time:
+* Thinking time: 10 mins
+* Implementation time: 1 hrs
  */
 
 // Generated at: 2026-12-05 16:40:41 +02:00
