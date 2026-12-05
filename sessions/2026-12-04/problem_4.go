@@ -4,7 +4,7 @@
 * Problem link: https://codeforces.com/problemset/problem/706/C
 * Problem name: C. Hard problem
 * Saved at: 2026-12-04 16:22:12 +02:00
-* Notes: A very challenging dynamic programming problem to implementat. [needs a revision]
+* Notes: A very challenging dynamic programming problem to implement. [needs a revision]
 * Thinking time: 20 mins
 * Implementation time: 1.5 hrs
  */
