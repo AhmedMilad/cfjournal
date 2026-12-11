@@ -1,14 +1,5 @@
 //go:build ignore
 
-/**
-* Problem link: 
-* Problem name: 
-* Saved at: 2026-12-11 17:05:24 +02:00
-* Notes: 
-* Thinking time: 
-* Implementation time: 
- */
-
 // Generated at: 2026-12-11 16:01:12 +02:00
 // I'm so normal.
 
